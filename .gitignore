@@ -1,0 +1,6 @@
+/favicons/*
+/imagens/*
+!/imagens/.gitkeep
+!/favicons/.gitkeep
+
+/node_modules
